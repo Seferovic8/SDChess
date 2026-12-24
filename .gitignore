@@ -1,6 +1,14 @@
-/guiApp/build
-/terminalApp/x64
-/.vs
-/guiApp/b
-/terminalApp/.vs
-/terminalApp/.vs
+# Visual Studio
+.vs/
+*.user
+*.aps
+
+# Engine build output
+/engine/x64/
+/engine/Debug/
+/engine/Release/
+/engine/SDchess/
+
+# GUI (CMake) build output
+/guiApp/build/
+/guiApp/b/
